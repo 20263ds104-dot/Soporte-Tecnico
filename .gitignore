@@ -1,0 +1,27 @@
+﻿# Archivos compilados
+*.class
+
+# Carpetas de compilación
+target/
+build/
+out/
+bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
